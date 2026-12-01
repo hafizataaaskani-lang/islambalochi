@@ -1,7 +1,10 @@
 {
   "version": 1,
   "enabled": false,
-  "pin_hash": "eec44e88",
+  "public_from": "2027-01-01",
+  "admission_from": "2027-01-15",
+  "teachers_open": false,
+  "pin_hash": "ec0d6232",
   "registration_free": true,
   "trial_classes": 3,
   "classes_start": "2027-01",
