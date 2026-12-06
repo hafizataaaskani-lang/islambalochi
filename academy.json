@@ -1,7 +1,7 @@
 {
   "version": 1,
   "enabled": false,
-  "public_from": "2027-01-01",
+  "public_from": "2027-02-01",
   "admission_from": "2027-01-15",
   "teachers_open": false,
   "pin_hash": "ec0d6232",
